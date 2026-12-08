@@ -1,3 +1,3 @@
 # Bingbongle
 
-A daily NYC subway puzzle: https://drakeweissman.github.io/bingbongle/
+A daily NYC subway puzzle: https://bingbongle.com
